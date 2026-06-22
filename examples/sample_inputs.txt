@@ -4,3 +4,10 @@ SGVsbG8=
 Uryyb
 Svool
 .... . .-.. .-.. ---
+
+python -m cipher_lab.cli "SGVsbG8="
+python -m cipher_lab.cli "0x48656c6c6f"
+python -m cipher_lab.cli "01001000 01101001"
+python -m cipher_lab.cli "Uryyb"
+python -m cipher_lab.cli "Svool"
+python -m cipher_lab.cli ".... . .-.. .-.. ---"
